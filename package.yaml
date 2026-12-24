@@ -9,4 +9,4 @@ dependencies:
     version: ^1.16.2
   openai:
     url: github.com/toitware/toit-openai
-    version: ^0.1.0
+    version: ^0.2.2
